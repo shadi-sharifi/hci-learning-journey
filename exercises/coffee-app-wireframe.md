@@ -30,3 +30,24 @@ The assumed target users are students and office employees who may want to order
 - Account section
 
 ## Wireframe
+
+<p align="center">
+  <img
+    src="https://github.com/shadi-sharifi/hci-learning-journey/blob/main/Wireframe.png?raw=true"
+    alt="Coffee App Wireframe"
+    width="300"
+  >
+</p>
+
+##Final Figma Design
+This is my very First Design with Figma. I designed it just to show what is in my head, but definatly it needs improvements. 
+
+## Wireframe
+
+<p align="center">
+  <img
+    src="https://github.com/shadi-sharifi/hci-learning-journey/blob/main/first-figma-design-exercise.png?raw=true"
+    alt="Coffee App Wireframe"
+    width="300"
+  >
+</p>
